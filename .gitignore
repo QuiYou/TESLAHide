@@ -1,0 +1,4 @@
+# 这个仓库只放编译好的 deb，源码一律不进仓库
+*
+!.gitignore
+!teslahide.deb
